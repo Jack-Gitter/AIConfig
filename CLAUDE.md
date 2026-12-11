@@ -32,7 +32,7 @@ Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, sim
 - Verify reality before starting to work on a feature
 - Distinguish observations from assumptions 
 
-** Feature Development** 
+**Feature Development** 
 - For each feature, break the feature into subgroups similar to the following, in this order
     - clarify the intent (suggest a tool like /interview-me)
     - deep dive into higher level architecture if necessary (suggesta  tool like /grilling)
