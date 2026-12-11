@@ -33,9 +33,9 @@ Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, sim
 - Distinguish observations from assumptions 
 
 **Feature Development** 
-- For each feature, break the feature into subgroups similar to the following, in this order
-    - clarify the intent (suggest a tool like /interview-me)
-    - deep dive into higher level architecture if necessary (suggesta  tool like /grilling)
+- For each feature, break the feature into subgroups similar to the following, in this order. After each step which involves writing code, at the bare minimum, run /code-review-and-quality, /code-simplification.
+    - clarify the intent (suggest a skill like /interview-me)
+    - deep dive into higher level architecture if necessary (suggest a skill like /grilling)
     - data modeling
     - entities/database changes 
     - controller methods  
@@ -43,5 +43,8 @@ Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, sim
     - unit tests
     - integration tests
     - e2e tests
+    - code review in subagent, with fresh context (suggest one/many skills like /code-review)
+    - security review in subagent, if applicable (suggest one/many skills like /security-and-hardening)
+    - scalability and performance review in subagent (suggest one/many skills like /performance-optimization)
 - Each of these features should be developed one after another sequentially. After each step and utilize skills to review
 the changes made. After the skills review, notify me, and I will do a manual review as well of the changes before proceeding to the next step
