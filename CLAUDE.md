@@ -44,5 +44,4 @@ Ask yourself: "Would a senior engineer say this is overcomplicated?" If yes, sim
     - integration tests
     - e2e tests
 - Each of these features should be developed one after another sequentially. After each step and utilize skills to review
-the changes made. After the skills review, notify me, and I will do a manual review as well of the changes before proceeding to the next step. Once
-the final changes are done, please invoke subagents to do another final quality control, regression testing, and full feature testing
+the changes made, including code quality checks, security checks, robustness and performance checks, etc. After the skills review, notify me, and I will do a manual review as well of the changes before proceeding to the next step. Once the final changes are done, please invoke subagents to do another final quality control, regression testing, and full feature testing.
